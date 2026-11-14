@@ -1,0 +1,7 @@
+# The uploaded Kaggle notebook used these versions.
+# Keep the platform's CUDA-compatible PyTorch installation.
+# Observed: Python 3.13.16, torch 2.11.0+cu130, 2 x T4.
+# This file does not specify a Blackwell-compatible Docker base image.
+transformers==5.20.2
+accelerate==1.15.0
+bitsandbytes==0.50.2

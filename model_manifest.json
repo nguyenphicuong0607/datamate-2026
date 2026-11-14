@@ -1,0 +1,24 @@
+{
+  "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "revision": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+  "license": "Apache-2.0",
+  "total_parameters": 7615616512,
+  "revision_last_modified": "2025-01-12T02:03:41Z",
+  "weights_cutoff": "2026-10-26",
+  "quantization": {
+    "load_in_4bit": true,
+    "quant_type": "nf4",
+    "double_quant": true,
+    "compute_dtype": "float16"
+  },
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 96
+  },
+  "inference_models": [
+    "Qwen/Qwen2.5-Coder-7B-Instruct"
+  ],
+  "fine_tuning_performed": false,
+  "source": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct",
+  "status": "Loaded by user on Kaggle; not loaded in the CPU refactoring workspace"
+}
